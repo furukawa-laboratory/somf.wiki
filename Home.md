@@ -18,19 +18,10 @@
 # How to use?
 
 ## How to introduce into your repository リポジトリへの導入方法
-Please introduce somf into your repository by using **submodule** which is git function. search "submodule git" on google!  
-gitの**submodule**機能を用いて自分のリポジトリにflibを導入してください．
-
-
-※submoduleは簡単に言うとリポジトリの中にリポジトリを入れる機能です．これを使うと以下のようなことができます
-- 自分の研究プロジェクトのリポジトリ内にsomfを入れることができる（自分のリポジトリからsomfにあるライブラリを利用できる）
-- リモートのsomfでプッシュがあるとそれをフェッチしてマージできる（もちろんそれをしないことも可能）
-
-ネット上ではコマンドラインからの導入の解説がほどんどですが，ある程度source treeで管理することもできます．
-
-詳しくは以下をチェックするか検索してみてください．  
-[Git submodule の基礎 - Qiita](https://qiita.com/sotarok/items/0d525e568a6088f6f6bb)  
-[Git submoduleの押さえておきたい理解ポイントのまとめ - Qiita](https://qiita.com/kinpira/items/3309eb2e5a9a422199e9)
+以下のようなやり方があります
+- poetry
+- 自分でsetup.pyなどの設定ファイルを書くなどしてパスを通す
+- submodule（非推奨）
 
 ### submoduleで導入した後の設定（Pycharm）
 Pycharm上で利用する場合は，somfのディレクトリをSource rootに設定すると，somfのチュートリアルコードと同様の書き方でライブラリを利用することができます．ただし，大元のリポジトリの中にsomf内のディレクトリと同じ名前のディレクトリがあるするとコンフリクトを起こしたりするので注意してください．
